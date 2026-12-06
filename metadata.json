@@ -1,0 +1,6 @@
+{
+  "name": "QuickCare Services — Sultanganj",
+  "description": "Home Blood Collection & Local Repair Booking for Sultanganj & nearby areas. Bilingual Hindi + English PWA with instant WhatsApp booking, live tracking, and admin dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
